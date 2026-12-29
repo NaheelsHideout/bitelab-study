@@ -78,8 +78,8 @@ def process_request():
 component = st.components.v2.component(
     "bitelab_checkout_study",
     html='<div class="bitelab-root"></div>',
-    css=(ROOT / "frontend" / "style.css").read_text(encoding="utf-8"),
-    js=(ROOT / "frontend" / "bundle.js").read_text(encoding="utf-8"),
+    css=(ROOT / "style.css").read_text(encoding="utf-8"),
+    js=(ROOT / "bundle.js").read_text(encoding="utf-8"),
     isolate_styles=True,
 )
 component(key="bitelab", data={"response": st.session_state.bitelab_response}, on_request_change=process_request)
