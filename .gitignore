@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+.env
+*.pyc
+__pycache__/
+frontend/node_modules/
+.pytest_cache/
